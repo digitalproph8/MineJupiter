@@ -1,0 +1,1 @@
+SRBMiner-MULTI.exe --algorithm randomx --pool stratum+tcp://rx.unmineable.com:3333 --wallet JUP:8FK2zGjbYApVW77eaNvUzSFZ5AqK3a1R4zNBNL5ByW7P.unmineable_worker_fqyinvze#gse8-vr3z
